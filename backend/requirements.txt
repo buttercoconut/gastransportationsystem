@@ -1,0 +1,10 @@
+"""Requirements for the backend.
+
+Only the core dependencies are listed; you can add more (e.g., `uvicorn`,
+`alembic`) as needed.
+"""
+
+fastapi==0.95.0
+pydantic==1.10.2
+SQLAlchemy==1.4.41
+uvicorn==0.22.0
